@@ -40,7 +40,7 @@
 <br clear="all" />
 
 #### Song
-![Now Playing on Kleio](https://kleio-widget.gifanda1212.workers.dev/api/widget.svg)
+![Now Playing on Kleio](https://kleio-widget.gifanda1212.workers.dev/api/widget.svg?theme=dark)
 
 <img src="./img/klein1.png" width="270" align="right" />
 <br/>
